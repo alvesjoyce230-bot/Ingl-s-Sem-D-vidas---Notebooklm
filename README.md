@@ -24,29 +24,29 @@ Os objetivos de estudo definidos são:
 As fontes selecionadas para este caderno incluem manuais práticos, dicionários técnicos e guias pedagógicos:
 
 ### FONTES DE VÍDEO:
--[x] https://www.youtube.com/watch?v=fLwT0I-ksC0
--[x] https://www.youtube.com/watch?v=JxHiuCI2Xro
--[x] https://www.youtube.com/watch?v=dluifUaMDUo
--[x] https://www.youtube.com/watch?v=6NEV16Zqx7c
--[x] https://www.youtube.com/watch?v=XVUA2dhP4tY
--[x] https://www.youtube.com/watch?v=AKOEY9PuRfY
+☑ https://www.youtube.com/watch?v=fLwT0I-ksC0
+
+☑ https://www.youtube.com/watch?v=JxHiuCI2Xro
+
+☑ https://www.youtube.com/watch?v=dluifUaMDUo
+
+☑ https://www.youtube.com/watch?v=6NEV16Zqx7c
+
+☑ https://www.youtube.com/watch?v=XVUA2dhP4tY
+
+☑ https://www.youtube.com/watch?v=AKOEY9PuRfY
 
 ### FONTES DE TEXTO: 
 
--[x] TORRES, Nelson. Gramática prática da língua inglesa: o inglês descomplicado. Disponível em: https://fadenorte.edu.br/wp-content/uploads/2024/12/Gramatica-Pratica-da-Lingua-Inglesa-O-Ingles-Descomplicado-Nelson-Torres.pdf
-. Acesso em: 4 abr. 2026.
+☑ TORRES, Nelson. Gramática prática da língua inglesa: o inglês descomplicado. Disponível em: https://fadenorte.edu.br/wp-content/uploads/2024/12/Gramatica-Pratica-da-Lingua-Inglesa-O-Ingles-Descomplicado-Nelson-Torres.pdf. Acesso em: 4 abr. 2026.
 
--[x] COLÉGIO ACADEMIA. Gramática da língua inglesa. Disponível em: https://colegioacademia.com.br/admin/professores/arquivos_upl/7_linguainglesa.gramatica.pdf
-. Acesso em: 4 abr. 2026.
+☑ COLÉGIO ACADEMIA. Gramática da língua inglesa. Disponível em: https://colegioacademia.com.br/admin/professores/arquivos_upl/7_linguainglesa.gramatica.pdf. Acesso em: 4 abr. 2026.
 
--[x] Gramática inglesa: o guia completo. Disponível em: https://fadenorte.edu.br/wp-content/uploads/2024/12/Gramatica_inglesa_O_Guia_Completo.pdf
-. Acesso em: 4 abr. 2026.
+☑ Gramática inglesa: o guia completo. Disponível em: https://fadenorte.edu.br/wp-content/uploads/2024/12/Gramatica_inglesa_O_Guia_Completo.pdf. Acesso em: 4 abr. 2026.
 
--[x] BASSANI, Sanda. Inglês comunicativo. Disponível em: https://edifes.ifes.edu.br/images/stories/Ingles_Comunicativo-Sanda_Bassani.pdf
-. Acesso em: 4 abr. 2026.
+☑ BASSANI, Sanda. Inglês comunicativo. Disponível em: https://edifes.ifes.edu.br/images/stories/Ingles_Comunicativo-Sanda_Bassani.pdf. Acesso em: 4 abr. 2026.
 
--[x] ABSOLAR. Dicionário Português-Inglês (setor energético). Disponível em: https://www.absolar.org.br/wp-content/uploads/2021/02/Dicion%C3%A1rio%20Portugu%C3%AAs-Ingl%C3%AAs.pdf
-. Acesso em: 4 abr. 2026.
+☑ ABSOLAR. Dicionário Português-Inglês (setor energético). Disponível em: https://www.absolar.org.br/wp-content/uploads/2021/02/Dicion%C3%A1rio%20Portugu%C3%AAs-Ingl%C3%AAs.pdf. Acesso em: 4 abr. 2026.
 
 ## 🎲Engenharia de Prompts
 Durante a interação com a IA, foram testadas diferentes abordagens para extrair informações precisas:
@@ -86,8 +86,8 @@ SLA (Service Level Agreement): Acordo de nível de serviço, usado no contexto d
 
 - "Explique a técnica de shadowing mencionada no relatório de Ecossistema de Aprendizagem e como aplicá-la com notícias da BBC."
 
-## 🗽Demosntração Projeto
-[Link Demonstração:](https://notebooklm.google.com/notebook/8f68adc8-5f9d-4135-bee6-d8d42c7bf3e2)
+## 🗽Link do Projeto
+[Link Projeto:](https://notebooklm.google.com/notebook/8f68adc8-5f9d-4135-bee6-d8d42c7bf3e2)
 
 ## 💻 Pessoas Autoras
 <img width="199" height="250" alt="image" src="https://github.com/user-attachments/assets/8a6047b9-1f67-422a-882b-c2637702e136" />
